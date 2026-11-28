@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-28T12:24:20-06:00",
+ "generated_at": "2026-11-28T16:16:51-06:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-11-28T12:24:20-06:00",
-  "next_scan": "2026-11-28T16:00:00-06:00",
+  "last_scan": "2026-11-28T16:16:51-06:00",
+  "next_scan": "2026-11-28T20:00:00-06:00",
   "activity": [
-   "Noon scan: X watchlist accounts (quantum and AI batches), launchpad/venue accounts, quantum and AI keyword searches since 8 AM CT, SafeTrade tickers via CoinGecko, pnp.fun",
-   "AI: GenLayer promoted pnp.fun, a free weekend experiment on GenLayer testnet where AI coding agents submit Lean-checked proofs (P vs NP, Yang-Mills, post-quantum signature aggregation) and earn research points; forecasters earn accuracy scores. No token, no cost; any link to the GEN airdrop is unconfirmed. Motes shill wave and Slime agent memecoin (rejected)",
-   "Quantum: Algorand adding Falcon post-quantum signing for wallet data (ARC-60). Soqucoin restated its public emission schedule. Asentum farm posts and QOM mainnet reply-spam (repeats)",
-   "SafeTrade 43 bases via CoinGecko (CNX and XNT not shown vs 8 AM, likely rotation), no AI or quantum adds"
+   "4 PM scan: X watchlist accounts (quantum batch + AI batch), SafeTrade/launchpad accounts, quantum and AI keyword searches since 12:20 PM CT, SafeTrade tickers via CoinGecko",
+   "AI: no new official posts from GenLayer, Flop, TermiX, Axis, DATA, Dataline, Verona, Teneo, Ritual, Crynux, Fraction AI or Kite since noon. Community posts report settled inference on the Flop testnet (third party; official site still says unscored). Motes Genesis shills (repeat)",
+   "Quantum: Soqucoin ML-DSA-44 explainer (official, no news). Algorand 4M post-quantum transactions recap (third party). QOMX mainnet reply-spam and Asentum farm posts (repeats)",
+   "SafeTrade 43 bases via CoinGecko, unchanged since noon, no AI or quantum adds"
   ],
-  "x_reads_left_today": 979
+  "x_reads_left_today": 971
  },
  "watchlist": [
   {
@@ -1697,7 +1697,7 @@
    "at": "2026-11-28T08:09:12-06:00"
   }
  ],
- "snapshot_note": "Noon scan Sat 11/28 ~12:35 PM CT. No priority (0/3). New: GenLayer pnp.fun research-points experiment (official post, free, reward link to GEN unconfirmed). SafeTrade 43 bases, no niche adds. Not financial advice.",
+ "snapshot_note": "4 PM scan Sat 11/28 ~4:25 PM CT. No priority (0/3). No new open campaigns or pre-launch updates since noon. X since 12:20 PM CT; SafeTrade tickers ~4:20 PM CT (43 bases, no niche adds). Not financial advice.",
  "deadlines": [
   {
    "project": "Quantus",
