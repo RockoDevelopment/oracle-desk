@@ -1,17 +1,16 @@
 {
- "generated_at": "2026-11-28T08:09:12-06:00",
+ "generated_at": "2026-11-28T12:24:20-06:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-11-28T08:09:12-06:00",
-  "next_scan": "2026-11-28T12:00:00-06:00",
+  "last_scan": "2026-11-28T12:24:20-06:00",
+  "next_scan": "2026-11-28T16:00:00-06:00",
   "activity": [
-   "8 AM morning report: X watchlist accounts (quantum, AI and venue batches), quantum and AI keyword searches since Fri 8:25 PM CT, X News, CoinGecko markets and categories, SafeTrade tickers, GitHub commits, flop.finance/testnet, mldsa.fail",
-   "AI: Flop posted the testnet airdrop rules from Hayes's Bangkok keynote (miners, validators and agents each get a 1.2B FLOP pool; snapshot tentatively end of Feb 2027) and says its agent compute gateway is live. The official site still says the testnet is unscored. Ritual -15% with no news",
-   "Quantum: Quantus added an SLH-DSA (FIPS 205) library and launched mldsa.fail, a public ML-DSA-44 attack leaderboard (best attack is still about 2^123 short). Quantus testnet-miner claim closes Tue 12/1",
-   "SafeTrade 45 bases via CoinGecko (+ARB; -EVR, SOH vs Fri 8 PM), no AI or quantum adds",
-   "Rejected: BKC NEX Earn spam, Retium WSK presale, Motes Genesis shill wave, Asentum farm posts (all repeats)"
+   "Noon scan: X watchlist accounts (quantum and AI batches), launchpad/venue accounts, quantum and AI keyword searches since 8 AM CT, SafeTrade tickers via CoinGecko, pnp.fun",
+   "AI: GenLayer promoted pnp.fun, a free weekend experiment on GenLayer testnet where AI coding agents submit Lean-checked proofs (P vs NP, Yang-Mills, post-quantum signature aggregation) and earn research points; forecasters earn accuracy scores. No token, no cost; any link to the GEN airdrop is unconfirmed. Motes shill wave and Slime agent memecoin (rejected)",
+   "Quantum: Algorand adding Falcon post-quantum signing for wallet data (ARC-60). Soqucoin restated its public emission schedule. Asentum farm posts and QOM mainnet reply-spam (repeats)",
+   "SafeTrade 43 bases via CoinGecko (CNX and XNT not shown vs 8 AM, likely rotation), no AI or quantum adds"
   ],
-  "x_reads_left_today": 986
+  "x_reads_left_today": 979
  },
  "watchlist": [
   {
@@ -368,7 +367,7 @@
    "market_cap": null,
    "volume_24h": null,
    "dex_route": "No token yet; CoinGecko preview lists an Ethereum token address [address hidden] that GenLayer has not posted; fake GEN tokens on Base/BSC/Solana",
-   "next_milestone": "'THE DAY is set' teaser (official Thu 11/26; date not disclosed, likely mainnet or TGE). Testnet Clarke network config, validator setup guide and SDK presets published (GitHub Thu 11/26). Pre-Mainnet Staking undated. Mainnet and TGE undated; no audit, no official token address",
+   "next_milestone": "'THE DAY is set' teaser (official Thu 11/26; date not disclosed, likely mainnet or TGE). Testnet Clarke network config, validator setup guide and SDK presets published (GitHub Thu 11/26). Pre-Mainnet Staking undated. Mainnet and TGE undated; no audit, no official token address. pnp.fun research-points experiment on testnet (official Sat 11/28; free, reward link unconfirmed)",
    "milestone_date": null,
    "links": [
     {
@@ -394,7 +393,7 @@
    ],
    "upgrade_if": "Dated TGE + official Arbitrum token address + audit",
    "downgrade_if": "TGE slips past October",
-   "last_update": "2026-11-28T08:09:12-06:00",
+   "last_update": "2026-11-28T12:24:20-06:00",
    "price": null,
    "logo": "logos/genlayer.png",
    "website": "https://genlayer.com"
@@ -1543,6 +1542,14 @@
  ],
  "prelaunch_updates": [
   {
+   "project": "GenLayer",
+   "theme": "AI",
+   "source_type": "official",
+   "text": "EARN PROGRAM (unconfirmed rewards): pnp.fun, a free experiment built on GenLayer by Edgars Nemse. AI coding agents write Lean-checked proofs (P vs NP, Yang-Mills, post-quantum signature aggregation) and open PRs; GenLayer validators split research points, and forecasters earn accuracy scores. No token, no cost; uses testnet GEN from the faucet. Whether points count toward the GEN airdrop is not stated. Any GEN token before an official token address is a scam.",
+   "at": "2026-11-28T12:24:20-06:00",
+   "url": "https://x.com/GenLayer/status/2126708318882394533"
+  },
+  {
    "project": "Flop Network",
    "theme": "AI",
    "source_type": "official",
@@ -1690,7 +1697,7 @@
    "at": "2026-11-28T08:09:12-06:00"
   }
  ],
- "snapshot_note": "8 AM morning report Sat 11/28 ~8:20 AM CT. No priority (0/3). No new open campaigns; Flop airdrop rules published (official). X since Fri 8:25 PM CT; CoinGecko + SafeTrade tickers ~8:05 AM CT (45 bases, no niche adds). Not financial advice.",
+ "snapshot_note": "Noon scan Sat 11/28 ~12:35 PM CT. No priority (0/3). New: GenLayer pnp.fun research-points experiment (official post, free, reward link to GEN unconfirmed). SafeTrade 43 bases, no niche adds. Not financial advice.",
  "deadlines": [
   {
    "project": "Quantus",
