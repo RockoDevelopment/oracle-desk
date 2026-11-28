@@ -106,9 +106,9 @@
      "score": 81
     }
    ],
-   "market_cap": 10408720,
+   "market_cap": 10433332,
    "fdv": 500900000.0,
-   "volume_24h": 289565,
+   "volume_24h": 301978,
    "dex_route": "Rhea Finance (NEAR) qtc.omft.near; Raydium (Solana) via NEAR Intents, live Thu 11/12 (official; Solana mint not posted by Quantus, verify in-app). CEX: Bitrue QTC/USDT. pump.fun and Base QTC tokens are impostors",
    "next_milestone": "Testnet-miner QTC airdrop claim closes Tue 12/1 (official; claim only in the official Quantus mobile wallet, final distribution shortly after). Blockchain Life Forum Dubai Tue 12/1 to Wed 12/2 (official, time TBA). New on GitHub Fri 11/27: SLH-DSA (FIPS 205) crate with HD wallet derivation, and the mldsa.fail public ML-DSA-44 attack leaderboard (best attack still ~2^123 short of a key)",
    "milestone_date": "2026-12-01T23:59:00-06:00",
@@ -136,12 +136,12 @@
    ],
    "upgrade_if": "Named-firm audit; more venues",
    "downgrade_if": "Chain halt; insider unlock pressure",
-   "last_update": "2026-11-28T15:07:05-06:00",
-   "price": 28.19,
+   "last_update": "2026-11-28T16:04:55-06:00",
+   "price": 28.28,
    "logo": "logos/quantus.png",
    "website": "https://www.quantus.com",
    "cg_id": "quantus",
-   "price_updated": "2026-11-28T15:07:05-06:00"
+   "price_updated": "2026-11-28T16:04:55-06:00"
   },
   {
    "name": "Ritual",
@@ -240,9 +240,9 @@
      "score": 76
     }
    ],
-   "market_cap": 39021051,
+   "market_cap": 39358357,
    "fdv": null,
-   "volume_24h": 1657876,
+   "volume_24h": 1658657,
    "dex_route": "Base/BSC bridged 0x256E...8C37; official Base pool about $6 liquidity, so no real DEX route (CEX: Coinbase, Gate, MEXC)",
    "next_milestone": "Listed on Crypto.com Exchange and App Tue 11/24 (RITUAL/USD, CEX only). Fell ~15% in 24h to ~$0.0228 on ~$1.8M volume with no official news (snapshot Sat 11/28). Still missing real DEX liquidity on Base or BSC and an audit",
    "milestone_date": null,
@@ -266,11 +266,11 @@
    ],
    "upgrade_if": "Named-firm audit; real DEX liquidity on Base/BSC; more CEX listings",
    "downgrade_if": "Heavy airdrop or issuance selling; bridge or chain incident",
-   "last_update": "2026-11-28T15:07:05-06:00",
-   "price": 0.02168659,
+   "last_update": "2026-11-28T16:04:55-06:00",
+   "price": 0.02185691,
    "logo": "logos/ritual.png",
    "website": "https://ritual.net",
-   "price_updated": "2026-11-28T15:07:05-06:00",
+   "price_updated": "2026-11-28T16:04:55-06:00",
    "cg_id": "ritual"
   },
   {
@@ -494,9 +494,9 @@
      "score": 69
     }
    ],
-   "market_cap": 28026639,
+   "market_cap": 28100366,
    "fdv": 150700000.0,
-   "volume_24h": 2311224,
+   "volume_24h": 2284199,
    "dex_route": "No official DEX route (exchanges only)",
    "next_milestone": "Sui migration 'coming soon' teaser video (official Fri 11/27); migration date and swap instructions TBA. Trace Echo launched Fri 11/20 (official)",
    "milestone_date": null,
@@ -508,12 +508,12 @@
    ],
    "upgrade_if": "Migration date + audited Sui contracts",
    "downgrade_if": "Migration delays",
-   "last_update": "2026-11-28T15:07:05-06:00",
-   "price": 0.077431,
+   "last_update": "2026-11-28T16:04:55-06:00",
+   "price": 0.077638,
    "logo": "logos/data-network.png",
    "website": "https://www.datafdn.org",
    "cg_id": "story-2",
-   "price_updated": "2026-11-28T15:07:05-06:00"
+   "price_updated": "2026-11-28T16:04:55-06:00"
   },
   {
    "name": "Quip Network",
@@ -836,9 +836,9 @@
      "score": 68
     }
    ],
-   "market_cap": 1008812,
+   "market_cap": 986626,
    "fdv": null,
-   "volume_24h": 148219,
+   "volume_24h": 144383,
    "dex_route": "No official DEX route; CEX: SafeTrade (SOQ/USDT), NonKYC (SOQ/BTC+USDT), Biconomy (SOQ/USDT, indexed on CoinGecko Sun 11/8)",
    "next_milestone": "First anniversary Thu 12/17 (official). XT.com listing of native SOQ (official Sat 11/21; trading-open date TBA, CEX only). 'Unleashed before 2027' teaser (official, no details). Still no official DEX route",
    "milestone_date": "2026-12-17T00:00:00-06:00",
@@ -882,12 +882,12 @@
    ],
    "upgrade_if": "DEX liquidity, CMC listing, audit",
    "downgrade_if": "Pool centralization returns or partner claims don't hold up",
-   "last_update": "2026-11-28T15:07:05-06:00",
-   "price": 0.00014397,
+   "last_update": "2026-11-28T16:04:55-06:00",
+   "price": 0.00014084,
    "logo": "logos/soqucoin.png",
    "website": "https://soqu.org",
    "cg_id": "soqucoin",
-   "price_updated": "2026-11-28T15:07:05-06:00"
+   "price_updated": "2026-11-28T16:04:55-06:00"
   },
   {
    "name": "Axis Robotics",
@@ -978,9 +978,9 @@
      "score": 52
     }
    ],
-   "market_cap": 11464773,
+   "market_cap": 11463544,
    "fdv": null,
-   "volume_24h": 5648148,
+   "volume_24h": 2466367,
    "dex_route": "Uniswap v4 (Base) 0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea",
    "next_milestone": "Next Season 2 weekly settlement Sat 12/5 4:00 AM CT (Saturdays 10:00 UTC, claim on Base). CMO Base Build Show clip (official Sat 11/28)",
    "milestone_date": "2026-12-05T04:00:00-06:00",
@@ -1000,12 +1000,12 @@
    ],
    "upgrade_if": "Verified team, audit",
    "downgrade_if": "Heavy unlocks, more lock-up breaches, or no on-chain vesting published",
-   "last_update": "2026-11-28T15:07:05-06:00",
-   "price": 0.069483,
+   "last_update": "2026-11-28T16:04:55-06:00",
+   "price": 0.069489,
    "logo": "logos/axis-robotics.png",
    "website": "https://axisrobotics.ai",
    "cg_id": "axis-robotics",
-   "price_updated": "2026-11-28T15:07:05-06:00"
+   "price_updated": "2026-11-28T16:04:55-06:00"
   },
   {
    "name": "Flop Network",
@@ -1212,7 +1212,7 @@
      "score": 51
     }
    ],
-   "market_cap": 933640,
+   "market_cap": 933627,
    "fdv": null,
    "volume_24h": 95.92,
    "dex_route": "Uniswap v4 (Base) 0x9557dd9e241bc9636732623b672b4090af519396 (thin)",
@@ -1221,12 +1221,12 @@
    "links": [],
    "upgrade_if": "Deeper liquidity, audit",
    "downgrade_if": "Liquidity stays thin",
-   "last_update": "2026-11-28T15:07:05-06:00",
-   "price": 0.00053759,
+   "last_update": "2026-11-28T16:04:55-06:00",
+   "price": 0.00053756,
    "logo": "logos/crynux.png",
    "website": "https://crynux.io",
    "cg_id": "crynux",
-   "price_updated": "2026-11-28T15:07:05-06:00"
+   "price_updated": "2026-11-28T16:04:55-06:00"
   },
   {
    "name": "TermiX",
@@ -1519,9 +1519,9 @@
      "score": 66
     }
    ],
-   "price": 0.085077,
-   "market_cap": 7884524,
-   "volume_24h": 123088,
+   "price": 0.085074,
+   "market_cap": 7884534,
+   "volume_24h": 114973,
    "dex_route": "None verified (CEX: Bithumb, Bybit, Bitget, KuCoin, Gate, MEXC, Kraken)",
    "next_milestone": "Co-hosts Kite AI's 'Proof of AI' Bangkok Closing Night Sun 11/29 6 to 10 PM Bangkok time (5 to 9 AM CT), per official @GoKiteAI post. verUSD teased Mon 11/23 (undated). Audit of the PQ upgrade and an official DEX route still missing",
    "milestone_date": "2026-11-29T05:00:00-06:00",
@@ -1549,11 +1549,11 @@
    ],
    "upgrade_if": "Published audit of the PQ account upgrade, official docs naming the parameter sets, and an official DEX route",
    "downgrade_if": "PQ claims turn out marketing-only, or the paid promo wave is the only demand",
-   "last_update": "2026-11-28T15:07:05-06:00",
+   "last_update": "2026-11-28T16:04:55-06:00",
    "logo": "logos/verona.png",
    "website": "https://verona.dev",
    "cg_id": "verona",
-   "price_updated": "2026-11-28T15:07:05-06:00"
+   "price_updated": "2026-11-28T16:04:55-06:00"
   }
  ],
  "prelaunch_updates": [
@@ -2349,7 +2349,7 @@
    }
   ]
  },
- "prices_updated": "2026-11-28T15:07:05-06:00",
+ "prices_updated": "2026-11-28T16:04:55-06:00",
  "airdrops": [
   {
    "project": "TermiX",
