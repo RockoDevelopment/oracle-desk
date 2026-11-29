@@ -1680,7 +1680,7 @@
   "top3": [
    {
     "name": "Quantus",
-    "why": "Quantum pick: testnet-miner QTC claim closes Tue 12/1 (official mobile wallet only, past miners only). QTC \\$26.95 (-6.0%, 24h \\$26.77 to \\$28.8, ~\\$306,505 vol). DEX route: Rhea Finance (NEAR).",
+    "why": "Quantum pick: testnet-miner QTC claim closes Tue 12/1 (official mobile wallet only, past miners only). QTC $26.95 (-6.0%, 24h $26.77 to $28.8, ~$306,505 vol). DEX route: Rhea Finance (NEAR).",
     "logo": "logos/quantus.png",
     "url": "https://www.quantus.com"
    },
@@ -1700,13 +1700,13 @@
   "ai": [
    "Quiet night: no official posts from AI watchlist accounts since Sat 8:25 PM CT",
    "Flop: CLI, pi and Python SDK releases on GitHub; airdrop rules unchanged; site still says unscored",
-   "Ritual \\$0.02203797 (-3.6%), no news. Axis -8.6%; next settlement Sat 12/5 4 AM CT",
+   "Ritual $0.02203797 (-3.6%), no news. Axis -8.6%; next settlement Sat 12/5 4 AM CT",
    "Rejected: Motes Genesis shill wave, makefun USDC bounty spam"
   ],
   "quantum": [
    "Quantus testnet-miner QTC claim closes Tue 12/1 (official mobile wallet only)",
    "Quip QVRF quantum randomness for on-chain games (X News, third party)",
-   "Soqucoin -13.6% (~\\$143,743 vol), no news; brand refresh on GitHub",
+   "Soqucoin -13.6% (~$143,743 vol), no news; brand refresh on GitHub",
    "Narrative: Sui testnet ML-DSA-65 and AI-vs-cryptography (P vs NP) debate continue (third party)",
    "Rejected: Asentum farm posts, DAC Blockrium crate shills"
   ]
@@ -2058,7 +2058,7 @@
     "score": 81,
     "tier": "Strong",
     "dex": "Rhea Finance (NEAR)",
-    "note": "On SafeTrade the ticker is QUANTUS (=QTC); the separate QTC ticker on SafeTrade is a different, unrelated coin. DEX route: Rhea Finance (NEAR). -6.0% in 24h (range \\$26.77 to \\$28.8) on ~\\$306,505 volume. SafeTrade QUANTUS/USDT last ~\\$26.834 / ~\\$27,216 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "On SafeTrade the ticker is QUANTUS (=QTC); the separate QTC ticker on SafeTrade is a different, unrelated coin. DEX route: Rhea Finance (NEAR). -6.0% in 24h (range $26.77 to $28.8) on ~$306,505 volume. SafeTrade QUANTUS/USDT last ~$26.834 / ~$27,216 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "QUANTUS/USDT"
    },
    {
@@ -2071,7 +2071,7 @@
     "score": 65,
     "tier": "Spec",
     "dex": "",
-    "note": "No DEX route. XT.com listing announced Sat 11/21 (official, date TBA). -13.6% in 24h (range \\$0.00012991 to \\$0.00015632) on ~\\$143,743 volume. SafeTrade SOQ/USDT last ~\\$0.0001305 / ~\\$3,236 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "No DEX route. XT.com listing announced Sat 11/21 (official, date TBA). -13.6% in 24h (range $0.00012991 to $0.00015632) on ~$143,743 volume. SafeTrade SOQ/USDT last ~$0.0001305 / ~$3,236 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "SOQ/USDT"
    },
    {
@@ -2084,7 +2084,7 @@
     "score": 72,
     "tier": "WATCH",
     "dex": "",
-    "note": "No DEX route. +1.2% in 24h (range \\$1.62 to \\$1.76) on ~\\$10,531,496 volume. SafeTrade PEARL/USDT last ~\\$1.6824 / ~\\$1,148,489 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "No DEX route. +1.2% in 24h (range $1.62 to $1.76) on ~$10,531,496 volume. SafeTrade PEARL/USDT last ~$1.6824 / ~$1,148,489 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "PEARL/USDT"
    },
    {
@@ -2097,7 +2097,7 @@
     "score": 69,
     "tier": "WATCH",
     "dex": "WGNK Uniswap ETH",
-    "note": "DEX route: WGNK Uniswap ETH. -21.4% in 24h (range \\$0.109922 to \\$0.139918) on ~\\$8,910 volume (thin book, ignore the move). SafeTrade GNK/USDT last ~\\$0.11 / ~\\$8,910 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "DEX route: WGNK Uniswap ETH. -21.4% in 24h (range $0.109922 to $0.139918) on ~$8,910 volume (thin book, ignore the move). SafeTrade GNK/USDT last ~$0.11 / ~$8,910 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "GNK/USDT"
    },
    {
@@ -2110,7 +2110,7 @@
     "score": 52,
     "tier": "Spec",
     "dex": "Uniswap ETH thin",
-    "note": "DEX route: Uniswap ETH thin. +3.0% in 24h (range \\$0.00122784 to \\$0.00136761) on ~\\$68,789 volume. SafeTrade CLORE/USDT last ~\\$0.00115112 / ~\\$126 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "DEX route: Uniswap ETH thin. +3.0% in 24h (range $0.00122784 to $0.00136761) on ~$68,789 volume. SafeTrade CLORE/USDT last ~$0.00115112 / ~$126 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "CLORE/USDT"
    },
    {
@@ -2123,7 +2123,7 @@
     "score": 52,
     "tier": "Spec",
     "dex": "",
-    "note": "No DEX route. ML-DSA implemented in TASM (official, Nov 16 dev update). +0.0% in 24h (range \\$0.109926 to \\$0.12993) on ~\\$812 volume (thin book, ignore the move). SafeTrade NPT/USDT last ~\\$0.13 / ~\\$812 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "No DEX route. ML-DSA implemented in TASM (official, Nov 16 dev update). +0.0% in 24h (range $0.109926 to $0.12993) on ~$812 volume (thin book, ignore the move). SafeTrade NPT/USDT last ~$0.13 / ~$812 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "NPT/USDT"
    },
    {
@@ -2136,7 +2136,7 @@
     "score": 35,
     "tier": "REJECT",
     "dex": "",
-    "note": "No DEX route. -4.4% in 24h (range \\$0.108538 to \\$0.124733) on ~\\$25,658 volume. SafeTrade NOID/USDT last ~\\$0.11 / ~\\$25,658 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "No DEX route. -4.4% in 24h (range $0.108538 to $0.124733) on ~$25,658 volume. SafeTrade NOID/USDT last ~$0.11 / ~$25,658 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "NOID/USDT"
    },
    {
@@ -2149,7 +2149,7 @@
     "score": 47,
     "tier": "REJECT",
     "dex": "",
-    "note": "No DEX route. +1.8% in 24h (range \\$2.9 to \\$3.05) on ~\\$48,613 volume. SafeTrade TSC/USDT last ~\\$2.9724 / ~\\$48,345 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "No DEX route. +1.8% in 24h (range $2.9 to $3.05) on ~$48,613 volume. SafeTrade TSC/USDT last ~$2.9724 / ~$48,345 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "TSC/USDT"
    },
    {
@@ -2162,7 +2162,7 @@
     "score": 51,
     "tier": "WATCH",
     "dex": "Uniswap V4 Base thin",
-    "note": "DEX route: Uniswap V4 Base thin. +2.7% in 24h (range \\$0.00053752 to \\$0.00059967) on ~\\$16 volume (thin book, ignore the move). SafeTrade CNX/USDT last ~\\$0.0006 / ~\\$4 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
+    "note": "DEX route: Uniswap V4 Base thin. +2.7% in 24h (range $0.00053752 to $0.00059967) on ~$16 volume (thin book, ignore the move). SafeTrade CNX/USDT last ~$0.0006 / ~$4 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "CNX/USDT"
    }
   ],
@@ -2208,17 +2208,17 @@
    {
     "section": "tokens",
     "theme": "AI",
-    "text": "Ritual (76) -3.6% (\\$0.02203797, ~\\$1,801,442 vol), no news; still needs real DEX liquidity and an audit. Gonka -21% on ~$9K volume is a thin book, ignored."
+    "text": "Ritual (76) -3.6% ($0.02203797, ~$1,801,442 vol), no news; still needs real DEX liquidity and an audit. Gonka -21% on ~$9K volume is a thin book, ignored."
    },
    {
     "section": "tokens",
     "theme": "Quantum",
-    "text": "Quantus (81) -6.0% (\\$26.95, 24h \\$26.77 to \\$28.8, ~\\$306,505 vol). Soqucoin -13.6% (~\\$143,743 vol), no news. Scores unchanged."
+    "text": "Quantus (81) -6.0% ($26.95, 24h $26.77 to $28.8, ~$306,505 vol). Soqucoin -13.6% (~$143,743 vol), no news. Scores unchanged."
    },
    {
     "section": "safetrade",
     "theme": "Quantum",
-    "text": "SafeTrade 45 bases, no new niche listings. QUANTUS/USDT ~\\$26.834. Soqucoin XT.com listing still undated."
+    "text": "SafeTrade 45 bases, no new niche listings. QUANTUS/USDT ~$26.834. Soqucoin XT.com listing still undated."
    }
   ],
   "sources": [
