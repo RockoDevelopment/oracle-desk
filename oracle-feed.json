@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-11-29T07:59:08-06:00",
+ "generated_at": "2026-11-29T12:19:32-06:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-11-29T07:59:08-06:00",
-  "next_scan": "2026-11-29T12:00:00-06:00",
+  "last_scan": "2026-11-29T12:19:32-06:00",
+  "next_scan": "2026-11-29T16:00:00-06:00",
   "activity": [
-   "8 AM morning report: X watchlist accounts (quantum, AI and venue batches), quantum and AI keyword searches since Sat 8:25 PM CT, X News, CoinGecko markets and categories, SafeTrade tickers, GitHub commits",
-   "AI: quiet night. No posts from GenLayer, Ritual, DATA, Flop, Axis, TermiX, Fraction AI, Crynux, Teneo, Konnex, Gonka or Clore. Flop shipped CLI, pi and Python SDK releases on GitHub. Virtuals weekly recap. Motes Genesis shill wave (repeat)",
-   "Quantum: Verona wrapped the Kite AI Bangkok closing night. Quip QVRF (quantum randomness for games) in X News. Soqucoin -13.6% with no news. Sui testnet ML-DSA-65 (third party, repeat). Asentum farm posts (repeat)",
-   "SafeTrade 45 bases via CoinGecko (+CNX, EVR, SOH, URX; -DGB, SAFE vs Sat 8 PM; rotation), no new AI or quantum listings",
-   "Rejected: Motes Genesis shill wave, Asentum farm posts, makefun \"free USDC\" bounty spam, DAC Blockrium crate shills",
+   "Noon scan: X watchlist accounts (quantum, AI and venue batches), quantum and AI keyword searches since 8 AM CT, SafeTrade tickers via CoinGecko",
+   "AI: no official posts from GenLayer, Ritual, DATA, Flop, Axis, TermiX, Fraction AI, Crynux, Teneo or Konnex since 8 AM. Flop testnet explainer wave from third parties (still unscored). Motes Genesis shill wave (repeat). Radar: Pabal (AI agent market + horse-racing points game on GIWA testnet), not passing the filter",
+   "Quantum: Soqucoin (official) SoquShield wallet on Google Play, iOS TestFlight pending App Store review; ML-DSA-44 since block zero. Quip community explainers (third party). QMS Network testnet v0.1 goes offline Mon 11/30 ahead of the next release (third party, radar). Minerva testnet (rejected 11/26, repeat). Asentum farm posts (repeat)",
+   "SafeTrade 45 bases via CoinGecko, unchanged since 8 AM; no new AI or quantum listings",
    "0 of 3 HIGH PRIORITY alerts used; no new open campaigns"
   ],
   "alerts_used_today": 0,
   "alert_cap": 3,
-  "x_reads_left_today": 982
+  "x_reads_left_today": 968
  },
  "alerts": [],
  "watchlist": [
@@ -141,7 +140,7 @@
    ],
    "upgrade_if": "Named-firm audit; more venues",
    "downgrade_if": "Chain halt; insider unlock pressure",
-   "last_update": "2026-11-29T12:02:53-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": 26.99,
    "logo": "logos/quantus.png",
    "website": "https://www.quantus.com",
@@ -275,7 +274,7 @@
    ],
    "upgrade_if": "Named-firm audit; real DEX liquidity on Base/BSC; more CEX listings",
    "downgrade_if": "Heavy airdrop or issuance selling; bridge or chain incident",
-   "last_update": "2026-11-29T12:02:53-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": 0.02279662,
    "logo": "logos/ritual.png",
    "website": "https://ritual.net",
@@ -413,7 +412,7 @@
    ],
    "upgrade_if": "Dated TGE + official Arbitrum contract + audit",
    "downgrade_if": "TGE slips past October",
-   "last_update": "2026-11-29T07:59:08-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": null,
    "logo": "logos/genlayer.png",
    "website": "https://genlayer.com"
@@ -525,7 +524,7 @@
    ],
    "upgrade_if": "Migration date + audited Sui contracts",
    "downgrade_if": "Migration delays",
-   "last_update": "2026-11-29T12:02:53-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": 0.075337,
    "logo": "logos/data-network.png",
    "website": "https://www.datafdn.org",
@@ -639,7 +638,7 @@
    ],
    "upgrade_if": "Dated TGE, audit, mainnet",
    "downgrade_if": "More TGE slips",
-   "last_update": "2026-11-29T07:59:08-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": null,
    "logo": "logos/quip-network.png",
    "website": "https://quip.network"
@@ -751,7 +750,7 @@
    ],
    "upgrade_if": "Official Nov 11 confirmation",
    "downgrade_if": "Date moves",
-   "last_update": "2026-11-29T07:59:08-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": null,
    "logo": "logos/fraction-ai.png",
    "website": "https://fractionai.xyz"
@@ -869,7 +868,7 @@
    "fdv": null,
    "volume_24h": 154228,
    "dex_route": "No official DEX route; CEX: SafeTrade (SOQ/USDT), NonKYC (SOQ/BTC+USDT), Biconomy (SOQ/USDT, indexed on CoinGecko Sun 11/8)",
-   "next_milestone": "First anniversary Thu 12/17 (official). v2.7.0 and v2.8.0 upgrades next, undated (official Sat 11/28). Brand refresh and SoquShield pools card merged on GitHub Sat 11/28. XT.com listing of native SOQ (official Sat 11/21; date TBA, CEX only). Still no official DEX route",
+   "next_milestone": "First anniversary Thu 12/17 (official). v2.7.0 and v2.8.0 upgrades next, undated (official Sat 11/28). SoquShield wallet on Google Play, iOS via TestFlight pending App Store review (official Sun 11/29). XT.com listing of native SOQ (official Sat 11/21; date TBA, CEX only). Still no official DEX route",
    "milestone_date": "2026-12-17T00:00:00-06:00",
    "links": [
     {
@@ -911,7 +910,7 @@
    ],
    "upgrade_if": "DEX liquidity, CMC listing, audit",
    "downgrade_if": "Pool centralization returns or partner claims don't hold up",
-   "last_update": "2026-11-29T12:02:53-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": 0.00013267,
    "logo": "logos/soqucoin.png",
    "website": "https://soqu.org",
@@ -1033,7 +1032,7 @@
    ],
    "upgrade_if": "Verified team, audit",
    "downgrade_if": "Heavy unlocks, more lock-up breaches, or no on-chain vesting published",
-   "last_update": "2026-11-29T12:02:53-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": 0.069486,
    "logo": "logos/axis-robotics.png",
    "website": "https://axisrobotics.ai",
@@ -1155,7 +1154,7 @@
    ],
    "upgrade_if": "Testnet opens on time and runs stably; published airdrop rules; named engineering team; audit",
    "downgrade_if": "Delays; impostor tokens",
-   "last_update": "2026-11-29T07:59:08-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": null,
    "logo": "logos/flop-network.png",
    "website": "https://flop.finance"
@@ -1262,7 +1261,7 @@
    "links": [],
    "upgrade_if": "Deeper liquidity, audit",
    "downgrade_if": "Liquidity stays thin",
-   "last_update": "2026-11-29T12:02:53-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": 0.00054087,
    "logo": "logos/crynux.png",
    "website": "https://crynux.io",
@@ -1371,7 +1370,7 @@
    "links": [],
    "upgrade_if": "Dated TGE",
    "downgrade_if": "Revenue fades",
-   "last_update": "2026-11-29T07:59:08-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": null,
    "logo": "logos/termix.png",
    "website": "https://termix.ai"
@@ -1482,7 +1481,7 @@
    "links": [],
    "upgrade_if": "Official dated TGE + verified contract",
    "downgrade_if": "Second missed date",
-   "last_update": "2026-11-29T07:59:08-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "price": null,
    "logo": "logos/dac-chain.png",
    "website": "https://www.dachain.tech"
@@ -1602,7 +1601,7 @@
    ],
    "upgrade_if": "Published audit of the PQ account upgrade, official docs naming the parameter sets, and an official DEX route",
    "downgrade_if": "PQ claims turn out marketing-only, or the paid promo wave is the only demand",
-   "last_update": "2026-11-29T12:02:53-06:00",
+   "last_update": "2026-11-29T12:19:32-06:00",
    "logo": "logos/verona.png",
    "website": "https://verona.dev",
    "cg_id": "verona",
@@ -1730,35 +1729,35 @@
  },
  "rejections": [
   {
+   "name": "Pabal (GIWA testnet)",
+   "theme": "AI",
+   "score": 44,
+   "reason": "AI agent market and horse-racing points game on GIWA Sepolia; GIWA/Upbit incubation claimed only by Pabal itself, team unverified, no audit, social follow/repost quests. Radar only, not passed on",
+   "at": "2026-11-29T12:19:32-06:00"
+  },
+  {
    "name": "Motes Genesis",
    "theme": "AI",
    "score": 20,
    "reason": "Paid Genesis NFT with a promised $MOTES airdrop, pushed by a coordinated shill wave; no verified product or audit (repeat)",
-   "at": "2026-11-29T07:59:08-06:00"
+   "at": "2026-11-29T12:19:32-06:00"
   },
   {
    "name": "Asentum (ASE) farm posts",
    "theme": "Quantum",
    "score": 20,
    "reason": "Copy-paste \"farming the Asentum airdrop\" posts from low-follower accounts for an unverified PQ L1; no code, audit or team shown (repeat)",
-   "at": "2026-11-29T07:59:08-06:00"
+   "at": "2026-11-29T12:19:32-06:00"
   },
   {
-   "name": "makefun \"free USDC\" bounties",
-   "theme": "AI",
-   "score": 10,
-   "reason": "Referral-link \"earn $5 to $100 USDC daily\" promo from an airdrop-farming account; guaranteed-earnings language, not passed on",
-   "at": "2026-11-29T07:59:08-06:00"
-  },
-  {
-   "name": "DAC Chain Blockrium crates",
+   "name": "Minerva (MRV)",
    "theme": "Quantum",
-   "score": 48,
-   "reason": "\"$100 crates every day\" shill posts; still no official TGE post or contract from @dac_chain; stays REJECT tier",
-   "at": "2026-11-29T07:59:08-06:00"
+   "score": 35,
+   "reason": "Anonymous PQ PoW testnet account (32 followers), no audit or backing; repeat of the 11/26 reject",
+   "at": "2026-11-29T12:19:32-06:00"
   }
  ],
- "snapshot_note": "8 AM morning report Sun 11/29 ~8:10 AM CT. No HIGH PRIORITY (0/3). No new open campaigns. X since Sat 8:25 PM CT; CoinGecko + SafeTrade tickers ~8:00 AM CT (45 bases, no niche adds). Not financial advice.",
+ "snapshot_note": "Noon scan Sun 11/29 ~12:25 PM CT. No HIGH PRIORITY (0/3). No new open campaigns. X since 8 AM CT; SafeTrade tickers via CoinGecko ~12:20 PM CT (45 bases, no niche adds). Not financial advice.",
  "deadlines": [
   {
    "project": "Quantus",
