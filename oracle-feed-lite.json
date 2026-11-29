@@ -1,16 +1,17 @@
 {
- "generated_at": "2026-11-28T20:24:46-06:00",
+ "generated_at": "2026-11-29T07:59:08-06:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-11-28T20:24:46-06:00",
-  "next_scan": "2026-11-29T08:00:00-06:00",
+  "last_scan": "2026-11-29T07:59:08-06:00",
+  "next_scan": "2026-11-29T12:00:00-06:00",
   "activity": [
-   "8 PM scan: X watchlist accounts (quantum batch + AI batch), SafeTrade/launchpad accounts, quantum and AI keyword searches since 4:15 PM CT, SafeTrade tickers via CoinGecko",
-   "AI: Arthur Hayes pointed would-be FLOP miners to the testnet explorer model-usage page to pick hardware (founder; no new airdrop rules). No other official posts from GenLayer, TermiX, Axis, DATA, Dataline, Teneo, Ritual, Crynux, Fraction AI or Kite. Motes Genesis shills (repeat)",
-   "Quantum: Soqucoin mainnet passed block 67,000 and locked in its v2.6 security upgrade, with v2.7.0 and v2.8.0 next (official). Sui testnet ML-DSA-65 signatures and Cronos PQ validator keys (third party, established chains). Asentum farm and Americanfort quest posts (repeats)",
-   "SafeTrade 43 bases via CoinGecko, unchanged since 4 PM, no AI or quantum adds"
+   "8 AM morning report: X watchlist accounts (quantum, AI and venue batches), quantum and AI keyword searches since Sat 8:25 PM CT, X News, CoinGecko markets and categories, SafeTrade tickers, GitHub commits",
+   "AI: quiet night. No posts from GenLayer, Ritual, DATA, Flop, Axis, TermiX, Fraction AI, Crynux, Teneo, Konnex, Gonka or Clore. Flop shipped CLI, pi and Python SDK releases on GitHub. Virtuals weekly recap. Motes Genesis shill wave (repeat)",
+   "Quantum: Verona wrapped the Kite AI Bangkok closing night. Quip QVRF (quantum randomness for games) in X News. Soqucoin -13.6% with no news. Sui testnet ML-DSA-65 (third party, repeat). Asentum farm posts (repeat)",
+   "SafeTrade 45 bases via CoinGecko (+CNX, EVR, SOH, URX; -DGB, SAFE vs Sat 8 PM; rotation), no new AI or quantum listings",
+   "Rejected: Motes Genesis shill wave, Asentum farm posts, makefun \"free USDC\" bounty spam, DAC Blockrium crate shills"
   ],
-  "x_reads_left_today": 992
+  "x_reads_left_today": 982
  },
  "watchlist": [
   {
@@ -100,6 +101,10 @@
     {
      "date": "2026-11-28",
      "score": 81
+    },
+    {
+     "date": "2026-11-29",
+     "score": 81
     }
    ],
    "market_cap": 9983418,
@@ -131,7 +136,7 @@
    ],
    "upgrade_if": "Named-firm audit; more venues",
    "downgrade_if": "Chain halt; insider unlock pressure",
-   "last_update": "2026-11-29T06:58:44-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": 26.97,
    "logo": "logos/quantus.png",
    "website": "https://www.quantus.com",
@@ -233,12 +238,16 @@
     {
      "date": "2026-11-28",
      "score": 76
+    },
+    {
+     "date": "2026-11-29",
+     "score": 76
     }
    ],
    "market_cap": 39244979,
    "volume_24h": 1726788,
    "dex_route": "Base/BSC bridged [address hidden]; official Base pool about $6 liquidity, so no real DEX route (CEX: Coinbase, Gate, MEXC)",
-   "next_milestone": "Listed on Crypto.com Exchange and App Tue 11/24 (RITUAL/USD, CEX only). Fell ~15% in 24h to ~$0.0228 on ~$1.8M volume with no official news (snapshot Sat 11/28). Still missing real DEX liquidity on Base or BSC and an audit",
+   "next_milestone": "Listed on Crypto.com Exchange and App Tue 11/24 (RITUAL/USD, CEX only). ~$0.022 (-3.6% 24h, ~$1.8M volume) with no official news (snapshot Sun 11/29). Still missing real DEX liquidity on Base or BSC and an audit",
    "milestone_date": null,
    "links": [
     {
@@ -260,7 +269,7 @@
    ],
    "upgrade_if": "Named-firm audit; real DEX liquidity on Base/BSC; more CEX listings",
    "downgrade_if": "Heavy airdrop or issuance selling; bridge or chain incident",
-   "last_update": "2026-11-29T06:58:44-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": 0.02180277,
    "logo": "logos/ritual.png",
    "website": "https://ritual.net",
@@ -362,6 +371,10 @@
     {
      "date": "2026-11-28",
      "score": 71
+    },
+    {
+     "date": "2026-11-29",
+     "score": 71
     }
    ],
    "market_cap": null,
@@ -393,7 +406,7 @@
    ],
    "upgrade_if": "Dated TGE + official Arbitrum token address + audit",
    "downgrade_if": "TGE slips past October",
-   "last_update": "2026-11-28T12:24:20-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": null,
    "logo": "logos/genlayer.png",
    "website": "https://genlayer.com"
@@ -485,6 +498,10 @@
     {
      "date": "2026-11-28",
      "score": 69
+    },
+    {
+     "date": "2026-11-29",
+     "score": 69
     }
    ],
    "market_cap": 26897619,
@@ -500,7 +517,7 @@
    ],
    "upgrade_if": "Migration date + audited Sui on-chain code",
    "downgrade_if": "Migration delays",
-   "last_update": "2026-11-29T06:58:44-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": 0.074307,
    "logo": "logos/data-network.png",
    "website": "https://www.datafdn.org",
@@ -594,12 +611,16 @@
     {
      "date": "2026-11-28",
      "score": 65
+    },
+    {
+     "date": "2026-11-29",
+     "score": 65
     }
    ],
    "market_cap": null,
    "volume_24h": null,
    "dex_route": "No token yet; any QUIP token is a scam",
-   "next_milestone": "External chain audit, then mainnet and TGE (all undated). Developer-site network figures refreshed (GitHub Fri 11/27). Testnet passed 100k blocks Fri 11/20 (official). QuipSwap passed $3.5M in post-quantum swaps (official Fri 11/27)",
+   "next_milestone": "External chain audit, then mainnet and TGE (all undated). QVRF verifiable quantum randomness for on-chain games covered by X News Sun 11/29 (from a late-November Quip post). QuipSwap passed $3.5M in post-quantum swaps (official Fri 11/27)",
    "milestone_date": null,
    "links": [
     {
@@ -609,7 +630,7 @@
    ],
    "upgrade_if": "Dated TGE, audit, mainnet",
    "downgrade_if": "More TGE slips",
-   "last_update": "2026-11-28T08:09:12-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": null,
    "logo": "logos/quip-network.png",
    "website": "https://quip.network"
@@ -701,6 +722,10 @@
     {
      "date": "2026-11-28",
      "score": 63
+    },
+    {
+     "date": "2026-11-29",
+     "score": 63
     }
    ],
    "market_cap": null,
@@ -716,7 +741,7 @@
    ],
    "upgrade_if": "Official Nov 11 confirmation",
    "downgrade_if": "Date moves",
-   "last_update": "2026-11-28T08:09:12-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": null,
    "logo": "logos/fraction-ai.png",
    "website": "https://fractionai.xyz"
@@ -824,12 +849,16 @@
     {
      "date": "2026-11-28",
      "score": 68
+    },
+    {
+     "date": "2026-11-29",
+     "score": 68
     }
    ],
    "market_cap": 925186,
    "volume_24h": 146126,
    "dex_route": "No official DEX route; CEX: SafeTrade (SOQ/USDT), NonKYC (SOQ/BTC+USDT), Biconomy (SOQ/USDT, indexed on CoinGecko Sun 11/8)",
-   "next_milestone": "First anniversary Thu 12/17 (official). Mainnet passed block 67,000 and the v2.6 security upgrade is locked in; v2.7.0 and v2.8.0 next, undated (official Sat 11/28). XT.com listing of native SOQ (official Sat 11/21; trading-open date TBA, CEX only). Still no official DEX route",
+   "next_milestone": "First anniversary Thu 12/17 (official). v2.7.0 and v2.8.0 upgrades next, undated (official Sat 11/28). Brand refresh and SoquShield pools card merged on GitHub Sat 11/28. XT.com listing of native SOQ (official Sat 11/21; date TBA, CEX only). Still no official DEX route",
    "milestone_date": "2026-12-17T00:00:00-06:00",
    "links": [
     {
@@ -871,7 +900,7 @@
    ],
    "upgrade_if": "DEX liquidity, CMC listing, audit",
    "downgrade_if": "Pool centralization returns or partner claims don't hold up",
-   "last_update": "2026-11-29T06:58:44-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": 0.00013042,
    "logo": "logos/soqucoin.png",
    "website": "https://soqu.org",
@@ -965,6 +994,10 @@
     {
      "date": "2026-11-28",
      "score": 52
+    },
+    {
+     "date": "2026-11-29",
+     "score": 52
     }
    ],
    "market_cap": 11083041,
@@ -988,7 +1021,7 @@
    ],
    "upgrade_if": "Verified team, audit",
    "downgrade_if": "Heavy unlocks, more lock-up breaches, or no on-chain vesting published",
-   "last_update": "2026-11-29T06:58:44-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": 0.06717,
    "logo": "logos/axis-robotics.png",
    "website": "https://axisrobotics.ai",
@@ -1086,6 +1119,10 @@
     {
      "date": "2026-11-28",
      "score": 62
+    },
+    {
+     "date": "2026-11-29",
+     "score": 62
     }
    ],
    "market_cap": null,
@@ -1105,7 +1142,7 @@
    ],
    "upgrade_if": "Testnet opens on time and runs stably; published airdrop rules; named engineering team; audit",
    "downgrade_if": "Delays; look-alike tokens",
-   "last_update": "2026-11-28T08:09:12-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": null,
    "logo": "logos/flop-network.png",
    "website": "https://flop.finance"
@@ -1197,17 +1234,21 @@
     {
      "date": "2026-11-28",
      "score": 51
+    },
+    {
+     "date": "2026-11-29",
+     "score": 51
     }
    ],
    "market_cap": 958901,
    "volume_24h": 16.07,
    "dex_route": "Uniswap v4 (Base) [address hidden] (thin)",
-   "next_milestone": "AI chat app on Crynux GPUs (undated). Video generation docs merged (GitHub Fri 11/27) after node v3.8.0 video generation went live. Thin book (~$215 24h volume on CoinGecko)",
+   "next_milestone": "AI chat app on Crynux GPUs (undated). Task error-reporting and MCP guide updates on GitHub Sat 11/28. Thin book (~$16 24h volume on CoinGecko)",
    "milestone_date": null,
    "links": [],
    "upgrade_if": "Deeper liquidity, audit",
    "downgrade_if": "Liquidity stays thin",
-   "last_update": "2026-11-29T06:58:44-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": 0.00055213,
    "logo": "logos/crynux.png",
    "website": "https://crynux.io",
@@ -1301,6 +1342,10 @@
     {
      "date": "2026-11-28",
      "score": 52
+    },
+    {
+     "date": "2026-11-29",
+     "score": 52
     }
    ],
    "market_cap": null,
@@ -1311,7 +1356,7 @@
    "links": [],
    "upgrade_if": "Dated TGE",
    "downgrade_if": "Revenue fades",
-   "last_update": "2026-11-28T08:09:12-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": null,
    "logo": "logos/termix.png",
    "website": "https://termix.ai"
@@ -1407,6 +1452,10 @@
     {
      "date": "2026-11-28",
      "score": 48
+    },
+    {
+     "date": "2026-11-29",
+     "score": 48
     }
    ],
    "market_cap": null,
@@ -1417,7 +1466,7 @@
    "links": [],
    "upgrade_if": "Official dated TGE + verified token address",
    "downgrade_if": "Second missed date",
-   "last_update": "2026-11-28T08:09:12-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "price": null,
    "logo": "logos/dac-chain.png",
    "website": "https://www.dachain.tech"
@@ -1501,14 +1550,18 @@
     {
      "date": "2026-11-28",
      "score": 66
+    },
+    {
+     "date": "2026-11-29",
+     "score": 66
     }
    ],
    "price": 0.084722,
    "market_cap": 7851667,
    "volume_24h": 12050.09,
    "dex_route": "None verified (CEX: Bithumb, Bybit, Bitget, KuCoin, Gate, MEXC, Kraken)",
-   "next_milestone": "Co-hosts Kite AI's 'Proof of AI' Bangkok Closing Night Sun 11/29 6 to 10 PM Bangkok time (5 to 9 AM CT), per official @GoKiteAI post. verUSD teased Mon 11/23 (undated). Audit of the PQ upgrade and an official DEX route still missing",
-   "milestone_date": "2026-11-29T05:00:00-06:00",
+   "next_milestone": "Co-hosted Kite AI's 'Proof of AI' Bangkok Closing Night (Sun 11/29, done; official 'Incredible night' post). verUSD teased Mon 11/23 (undated). Audit of the PQ upgrade and an official DEX route still missing",
+   "milestone_date": null,
    "links": [
     {
      "label": "Fermi live (official)",
@@ -1533,7 +1586,7 @@
    ],
    "upgrade_if": "Published audit of the PQ account upgrade, official docs naming the parameter sets, and an official DEX route",
    "downgrade_if": "PQ claims turn out marketing-only, or the paid promo wave is the only demand",
-   "last_update": "2026-11-29T06:58:44-06:00",
+   "last_update": "2026-11-29T07:59:08-06:00",
    "logo": "logos/verona.png",
    "website": "https://verona.dev",
    "cg_id": "verona",
@@ -1541,6 +1594,14 @@
   }
  ],
  "prelaunch_updates": [
+  {
+   "project": "Quip Network",
+   "theme": "Quantum",
+   "source_type": "rumor",
+   "text": "X News summary (third party, Sun 11/29): Quip's QVRF uses quantum-generated random numbers hashed into Merkle trees and published on Ethereum before each game draw, with proofs for players. Product feature, no token or TGE news.",
+   "at": "2026-11-29T07:59:08-06:00",
+   "url": "https://docs.quip.network"
+  },
   {
    "project": "GenLayer",
    "theme": "AI",
@@ -1612,92 +1673,75 @@
    "text": "Teaser: 'Something very big is almost here. Stay close.' (thanks quest and wallet-link participants). The DAT public sale on Uniswap CCA is still undated; any DAT token before an official token address is a scam.",
    "at": "2026-11-26T16:19:48-06:00",
    "url": "https://x.com/DatalineAI/status/2126052802640441499"
-  },
-  {
-   "project": "Flop Network",
-   "theme": "AI",
-   "source_type": "founder",
-   "text": "Arthur Hayes: 'Come and use the free compute and qualify for mainnet FLOP.' The official testnet page still says the opening is unscored, with voucher earning off and no start block announced, so treat it as unconfirmed. Any FLOP token is a scam.",
-   "at": "2026-11-26T16:19:48-06:00",
-   "url": "https://x.com/CryptoHayes/status/2126052405737570513"
-  },
-  {
-   "project": "GenLayer",
-   "theme": "AI",
-   "source_type": "official",
-   "text": "Pre-Mainnet Staking article (Iván Raskovsky, Chief Ecosystem Officer): Clarke is the mainnet release candidate and mainnet arrives 'soon after' (no date). 1,543 validator seats; about a third go to early contributors backed by Foundation delegation for 1 year. When the program goes live (undated), staking GEN earns 1 Staking Point per GEN per day; 42k GEN per seat, smaller holders enter a lottery; unclaimed community airdrop GEN joins automatically; seats need 30 days of Clarke nodes. Snapshot just before mainnet. No official GEN token address yet: any GEN token on sale is a scam.",
-   "at": "2026-11-26T12:19:59-06:00",
-   "url": "https://x.com/GenLayer/status/2125984521577193484"
   }
  ],
  "digest": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "top3": [
    {
-    "name": "Flop Network",
-    "why": "AI pick: official airdrop rules now out (miners, validators and agents each get a 1.2B FLOP pool; snapshot tentatively end of Feb 2027), and the agent compute gateway is live. The site still says unscored, so confirm when scoring starts. Any FLOP token is a scam.",
-    "logo": "logos/flop-network.png",
-    "url": "https://flop.finance"
-   },
-   {
     "name": "Quantus",
-    "why": "Quantum pick: testnet-miner QTC claim closes Tue 12/1 (official mobile wallet only). New mldsa.fail ML-DSA-44 attack leaderboard and an SLH-DSA (FIPS 205) library. QTC $28.69 (-2.0%, 24h $28.58 to $29.8, ~$376,320 vol). DEX route: Rhea Finance (NEAR).",
+    "why": "Quantum pick: testnet-miner QTC claim closes Tue 12/1 (official mobile wallet only, past miners only). QTC \\$26.95 (-6.0%, 24h \\$26.77 to \\$28.8, ~\\$306,505 vol). DEX route: Rhea Finance (NEAR).",
     "logo": "logos/quantus.png",
     "url": "https://www.quantus.com"
    },
    {
-    "name": "Ritual",
-    "why": "AI watch (76): down 15.3% to $0.02275279 on ~$1,814,900 volume with no official news. Still CEX-heavy (Crypto.com); missing real DEX liquidity and an audit.",
-    "logo": "logos/ritual.png",
-    "url": "https://ritual.net"
+    "name": "GenLayer",
+    "why": "AI pick (71, closest to the bar): 'THE DAY is set' is still undated; weekend agent research experiment (P vs NP, PQ signature aggregation) runs on testnet. Still missing a dated launch, an audit and an official token address. Any GEN token is fake.",
+    "logo": "logos/genlayer.png",
+    "url": "https://www.genlayer.com"
+   },
+   {
+    "name": "Flop Network",
+    "why": "AI pick: official airdrop rules out (1.2B FLOP pool each for miners, validators and agents; snapshot tentatively end of Feb 2027) and new CLI/SDK releases shipped overnight, but the site still says the testnet is unscored. Any FLOP token is a scam.",
+    "logo": "logos/flop-network.png",
+    "url": "https://flop.finance"
    }
   ],
   "ai": [
-   "Flop (official): airdrop rules from the Bangkok keynote, 1.2B FLOP pool each for miners, validators and agents; snapshot tentatively end of Feb 2027; agent gateway live. Site still says unscored",
-   "GenLayer 71: no new official posts; THE DAY still undated",
-   "Ritual $0.02275279 (-15.3%), no news",
-   "Axis Season 2 next settlement Sat 12/5 4 AM CT. Crynux video-generation docs merged",
-   "Rejected: Motes Genesis shill wave (repeat)"
+   "Quiet night: no official posts from AI watchlist accounts since Sat 8:25 PM CT",
+   "Flop: CLI, pi and Python SDK releases on GitHub; airdrop rules unchanged; site still says unscored",
+   "Ritual \\$0.02203797 (-3.6%), no news. Axis -8.6%; next settlement Sat 12/5 4 AM CT",
+   "Rejected: Motes Genesis shill wave, makefun USDC bounty spam"
   ],
   "quantum": [
    "Quantus testnet-miner QTC claim closes Tue 12/1 (official mobile wallet only)",
-   "Quantus: mldsa.fail ML-DSA-44 attack leaderboard (best attack ~2^123 short); SLH-DSA (FIPS 205) library on GitHub",
-   "Narrative: Chamath thread on AI shortcuts vs Bitcoin cryptography; Rootstock PQ roadmap (Dilithium/SPHINCS+ 2026-27, third-party)",
-   "Radar: QOMX \"mainnet live\" claims via reply-spam (not vetted)",
-   "Rejected: BKC NEX Earn, Retium WSK presale, Asentum farm (repeats)"
+   "Quip QVRF quantum randomness for on-chain games (X News, third party)",
+   "Soqucoin -13.6% (~\\$143,743 vol), no news; brand refresh on GitHub",
+   "Narrative: Sui testnet ML-DSA-65 and AI-vs-cryptography (P vs NP) debate continue (third party)",
+   "Rejected: Asentum farm posts, DAC Blockrium crate shills"
   ]
  },
  "rejections": [
   {
-   "name": "BKC NEX Earn",
-   "theme": "Quantum",
-   "score": 10,
-   "reason": "Repeat copy-paste paid-ad posts (daily tasks, invite friends) from a 0-follower account; post-quantum claim unconfirmed, referral-driven",
-   "at": "2026-11-28T08:09:12-06:00"
-  },
-  {
-   "name": "Retium Whisk (WSK) presale",
-   "theme": "Quantum",
-   "score": 20,
-   "reason": "Paid presale on an unconfirmed-team PQ testnet pushed by low-follower accounts; not a free campaign, not passed on",
-   "at": "2026-11-28T08:09:12-06:00"
-  },
-  {
    "name": "Motes Genesis",
    "theme": "AI",
    "score": 20,
-   "reason": "Paid Genesis NFT with a promised airdrop, pushed by a coordinated shill wave; no verified product or audit",
-   "at": "2026-11-28T08:09:12-06:00"
+   "reason": "Paid Genesis NFT with a promised $MOTES airdrop, pushed by a coordinated shill wave; no verified product or audit (repeat)",
+   "at": "2026-11-29T07:59:08-06:00"
   },
   {
    "name": "Asentum (ASE) farm posts",
    "theme": "Quantum",
    "score": 20,
-   "reason": "Repeat airdrop-farm posts for an unconfirmed \"JS-native PQ L1\"; no code, audit or team shown",
-   "at": "2026-11-28T08:09:12-06:00"
+   "reason": "Copy-paste \"farming the Asentum airdrop\" posts from low-follower accounts for an unconfirmed PQ L1; no code, audit or team shown (repeat)",
+   "at": "2026-11-29T07:59:08-06:00"
+  },
+  {
+   "name": "makefun \"free USDC\" bounties",
+   "theme": "AI",
+   "score": 10,
+   "reason": "Referral-link \"earn $5 to $100 USDC daily\" promo from an airdrop-farming account; guaranteed-earnings language, not passed on",
+   "at": "2026-11-29T07:59:08-06:00"
+  },
+  {
+   "name": "DAC Chain Blockrium crates",
+   "theme": "Quantum",
+   "score": 48,
+   "reason": "\"$100 crates every day\" shill posts; still no official TGE post or token address from @dac_chain; stays REJECT tier",
+   "at": "2026-11-29T07:59:08-06:00"
   }
  ],
- "snapshot_note": "8 PM scan Sat 11/28 ~8:30 PM CT. No priority (0/3). No new open campaigns or pre-launch updates. X since 4:15 PM CT; SafeTrade tickers ~8:30 PM CT (43 bases, no niche adds). Not financial advice.",
+ "snapshot_note": "8 AM morning report Sun 11/29 ~8:10 AM CT. No priority (0/3). No new open campaigns. X since Sat 8:25 PM CT; CoinGecko + SafeTrade tickers ~8:00 AM CT (45 bases, no niche adds). Not financial advice.",
  "deadlines": [
   {
    "project": "Quantus",
@@ -1711,16 +1755,16 @@
   }
  ],
  "report": {
-  "updated": "2026-11-28T08:09:12-06:00",
-  "intro": "Quiet Saturday. No priority alerts (0 of 3) and no new open campaigns. Flop posted its testnet airdrop rules from Arthur Hayes's Bangkok keynote and says agents can buy compute on testnet now, though its site still calls the testnet unscored. Quantus launched a public ML-DSA attack leaderboard. Ritual fell about 15% with no news.",
-  "snapshots": "CoinGecko markets + SafeTrade tickers ~8:05 AM CT Sat 11/28; X posts since 2026-11-28T02:25:00Z (Fri 8:25 PM CT); X News; GitHub public commit search since Fri 8 AM CT (QRL 11, Quantus 8, Crynux 2, Flop 1, Quip 1, Soqucoin 1; GenLayer, Ritual, burnt-labs, btq-ag 0). CoinGecko quantum-resistant category 30 coins (no new). safetrade.com blocked (403); CoinGecko API tickers used.",
+  "updated": "2026-11-29T07:59:08-06:00",
+  "intro": "Quiet Sunday. No priority alerts (0 of 3) and no new open campaigns. AI watchlist accounts were silent overnight; Flop shipped new CLI and SDK releases. Verona wrapped the Kite AI Bangkok closing night. The Quantus testnet-miner claim closes Tue 12/1. Soqucoin fell about 14% with no news.",
+  "snapshots": "CoinGecko markets + SafeTrade tickers ~8:00 AM CT Sun 11/29; X posts since 2026-11-29T02:25:00Z (Sat 8:25 PM CT); X News; GitHub public commit search since Sat 8 AM CT (Flop 14, QRL 11, Soqucoin 6, Crynux 5, Quip 1, GenLayer 1; Quantus, Ritual, burnt-labs, btq-ag 0). CoinGecko quantum-resistant category 30 coins (no new). safetrade.com not used (403); CoinGecko API tickers used.",
   "disclaimer": "Research only, not financial advice. Never a recommendation to buy or sell. Snapshots can move quickly; thin books can print misleading prints.",
   "takeaways": [
-   "Flop airdrop rules (official): 1.2B FLOP pool each for miners, validators and agents; snapshot tentatively end of Feb 2027. Site still says unscored",
+   "Quiet night on official AI and quantum accounts; Flop shipped CLI, pi and Python SDK releases",
    "Still open: Quantus testnet-miner claim (to Tue 12/1, past miners only), Flop testnet, GenLayer S2 tasks, Teneo Beacon S5, Quip Points, TermiX Points, Axis S2",
-   "Quantus launched mldsa.fail (public ML-DSA-44 attack leaderboard) and added an SLH-DSA (FIPS 205) library",
-   "Ritual fell ~15% in 24h with no official news",
-   "Rejected: BKC NEX Earn, Retium WSK presale, Motes Genesis, Asentum farm (repeats)"
+   "Quip QVRF (quantum randomness for games) covered in X News",
+   "Soqucoin -13.6% and Quantus -6.0% with no official news",
+   "Rejected: Motes Genesis, Asentum farm, makefun USDC bounties, DAC Blockrium crate shills"
   ],
   "prelaunch": [
    {
@@ -1815,9 +1859,9 @@
     "theme": "Quantum",
     "category": "PQ PoW",
     "tier": "Strong",
-    "price": 28.69,
-    "market_cap": 10570425,
-    "volume_24h": 376320,
+    "price": 26.95,
+    "market_cap": 9979446,
+    "volume_24h": 306505,
     "score": 81,
     "dex": "Rhea Finance (NEAR)"
    },
@@ -1827,9 +1871,9 @@
     "theme": "Quantum",
     "category": "PQ ledger",
     "tier": "Strong",
-    "price": 0.863199,
-    "market_cap": 67670052,
-    "volume_24h": 19715.37,
+    "price": 0.912163,
+    "market_cap": 71507175,
+    "volume_24h": 33618,
     "score": 77,
     "dex": ""
    },
@@ -1839,9 +1883,9 @@
     "theme": "Quantum",
     "category": "PQ-adjacent L1",
     "tier": "Strong",
-    "price": 0.078406,
-    "market_cap": 712336822,
-    "volume_24h": 16668348,
+    "price": 0.07844,
+    "market_cap": 712516050,
+    "volume_24h": 16297058,
     "score": 78,
     "dex": "Native Algorand DEXs"
    },
@@ -1851,9 +1895,9 @@
     "theme": "Quantum",
     "category": "PQ",
     "tier": "Strong",
-    "price": 0.078166,
-    "market_cap": 11400041,
-    "volume_24h": 14447.97,
+    "price": 0.078724,
+    "market_cap": 11484403,
+    "volume_24h": 22510,
     "score": 67,
     "dex": ""
    },
@@ -1863,9 +1907,9 @@
     "theme": "Quantum",
     "category": "PQ PoW",
     "tier": "Spec",
-    "price": 0.00015078,
-    "market_cap": 1049976,
-    "volume_24h": 153439,
+    "price": 0.00013006,
+    "market_cap": 923360,
+    "volume_24h": 143743,
     "score": 68,
     "dex": ""
    },
@@ -1875,9 +1919,9 @@
     "theme": "Quantum",
     "category": "PQ accounts",
     "tier": "Spec",
-    "price": 0.085175,
-    "market_cap": 7893838,
-    "volume_24h": 166186,
+    "price": 0.084718,
+    "market_cap": 7851331,
+    "volume_24h": 11674.67,
     "score": 66,
     "dex": ""
    },
@@ -1887,9 +1931,9 @@
     "theme": "Quantum",
     "category": "PQ L1 claim",
     "tier": "Spec",
-    "price": 0.00913475,
-    "market_cap": 15525621,
-    "volume_24h": 92929,
+    "price": 0.00907562,
+    "market_cap": 15428553,
+    "volume_24h": 33684,
     "score": 58,
     "dex": "PancakeSwap / Uniswap"
    },
@@ -1899,9 +1943,9 @@
     "theme": "Quantum",
     "category": "PQ",
     "tier": "Spec",
-    "price": 0.03592358,
-    "market_cap": 1335253,
-    "volume_24h": 5743.66,
+    "price": 0.03388171,
+    "market_cap": 1259383,
+    "volume_24h": 34679,
     "score": 57,
     "dex": "PancakeSwap / Uniswap"
    },
@@ -1911,9 +1955,9 @@
     "theme": "Quantum",
     "category": "PQ",
     "tier": "Spec",
-    "price": 0.12991,
-    "market_cap": 625877,
-    "volume_24h": 3117.71,
+    "price": 0.129924,
+    "market_cap": 627205,
+    "volume_24h": 812.31,
     "score": 52,
     "dex": ""
    },
@@ -1923,9 +1967,9 @@
     "theme": "AI",
     "category": "AI execution L1",
     "tier": "HIGH",
-    "price": 0.02275279,
-    "market_cap": 40930374,
-    "volume_24h": 1814900,
+    "price": 0.02203797,
+    "market_cap": 39668340,
+    "volume_24h": 1801442,
     "score": 76,
     "dex": ""
    },
@@ -1935,9 +1979,9 @@
     "theme": "AI",
     "category": "AI data",
     "tier": "WATCH",
-    "price": 0.077715,
-    "market_cap": 28128428,
-    "volume_24h": 3697503,
+    "price": 0.07537,
+    "market_cap": 27282818,
+    "volume_24h": 1831219,
     "score": 69,
     "dex": ""
    },
@@ -1947,9 +1991,9 @@
     "theme": "AI",
     "category": "AI PoUW",
     "tier": "WATCH",
-    "price": 1.66,
-    "market_cap": 650706537,
-    "volume_24h": 14809056,
+    "price": 1.68,
+    "market_cap": 662162880,
+    "volume_24h": 10531496,
     "score": 72,
     "dex": ""
    },
@@ -1959,9 +2003,9 @@
     "theme": "AI",
     "category": "AI compute",
     "tier": "WATCH",
-    "price": 0.139903,
+    "price": 0.109936,
     "market_cap": 0,
-    "volume_24h": 9325.48,
+    "volume_24h": 8910.06,
     "score": 69,
     "dex": "WGNK Uniswap ETH"
    },
@@ -1971,9 +2015,9 @@
     "theme": "AI",
     "category": "Physical AI data",
     "tier": "WATCH",
-    "price": 0.073324,
-    "market_cap": 12106400,
-    "volume_24h": 6234094,
+    "price": 0.066374,
+    "market_cap": 10951629,
+    "volume_24h": 4562218,
     "score": 52,
     "dex": "Uniswap Base"
    },
@@ -1983,9 +2027,9 @@
     "theme": "AI",
     "category": "AI GPU",
     "tier": "Spec",
-    "price": 0.00123989,
-    "market_cap": 787834,
-    "volume_24h": 65815,
+    "price": 0.00127606,
+    "market_cap": 811214,
+    "volume_24h": 68789,
     "score": 52,
     "dex": "Uniswap ETH thin"
    },
@@ -1995,130 +2039,130 @@
     "theme": "AI",
     "category": "AI compute",
     "tier": "Spec",
-    "price": 0.00053752,
-    "market_cap": 933549,
-    "volume_24h": 214.55,
+    "price": 0.00055214,
+    "market_cap": 958923,
+    "volume_24h": 16.07,
     "score": 51,
     "dex": "Uniswap V4 Base thin"
    }
   ],
-  "safetrade_source": "CoinGecko exchanges/safe_trade/tickers snapshot Sat 11/28 ~8:05 AM CT (45 unique bases: +ARB and -EVR, SOH vs Fri 8 PM; off-niche rotation, no new AI or quantum listings). safetrade.com announcements and launchpad pages return 403 (Cloudflare) from the box.",
+  "safetrade_source": "CoinGecko exchanges/safe_trade/tickers snapshot Sun 11/29 ~8:00 AM CT (45 unique bases: +CNX, EVR, SOH, URX and -DGB, SAFE vs Sat 8 PM; rotation, no new AI or quantum listings). safetrade.com pages return 403 (Cloudflare) from the box.",
   "safetrade": [
    {
     "project": "Quantus",
     "ticker": "QUANTUS",
     "theme": "Quantum",
-    "price": 28.69,
-    "market_cap": 10570425,
-    "volume_24h": 376320,
+    "price": 26.95,
+    "market_cap": 9979446,
+    "volume_24h": 306505,
     "score": 81,
     "tier": "Strong",
     "dex": "Rhea Finance (NEAR)",
-    "note": "On SafeTrade the ticker is QUANTUS (=QTC); the separate QTC ticker on SafeTrade is a different, unrelated coin. DEX route: Rhea Finance (NEAR). -2.0% in 24h (range $28.58 to $29.8) on ~$376,320 volume. SafeTrade QUANTUS/USDT last ~$28.338 / ~$34,644 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "On SafeTrade the ticker is QUANTUS (=QTC); the separate QTC ticker on SafeTrade is a different, unrelated coin. DEX route: Rhea Finance (NEAR). -6.0% in 24h (range \\$26.77 to \\$28.8) on ~\\$306,505 volume. SafeTrade QUANTUS/USDT last ~\\$26.834 / ~\\$27,216 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "QUANTUS/USDT"
    },
    {
     "project": "Soqucoin",
     "ticker": "SOQ",
     "theme": "Quantum",
-    "price": 0.00015078,
-    "market_cap": 1049976,
-    "volume_24h": 153439,
+    "price": 0.00013006,
+    "market_cap": 923360,
+    "volume_24h": 143743,
     "score": 65,
     "tier": "Spec",
     "dex": "",
-    "note": "No DEX route. XT.com listing announced Sat 11/21 (official, date TBA). -4.8% in 24h (range $0.00015046 to $0.00016738) on ~$153,439 volume. SafeTrade SOQ/USDT last ~$0.0001496 / ~$8,033 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "No DEX route. XT.com listing announced Sat 11/21 (official, date TBA). -13.6% in 24h (range \\$0.00012991 to \\$0.00015632) on ~\\$143,743 volume. SafeTrade SOQ/USDT last ~\\$0.0001305 / ~\\$3,236 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "SOQ/USDT"
    },
    {
     "project": "Pearl",
     "ticker": "PEARL",
     "theme": "AI",
-    "price": 1.66,
-    "market_cap": 650706537,
-    "volume_24h": 14809056,
+    "price": 1.68,
+    "market_cap": 662162880,
+    "volume_24h": 10531496,
     "score": 72,
     "tier": "WATCH",
     "dex": "",
-    "note": "No DEX route. -4.6% in 24h (range $1.6 to $1.78) on ~$14,809,056 volume. SafeTrade PEARL/USDT last ~$1.6587 / ~$1,680,713 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "No DEX route. +1.2% in 24h (range \\$1.62 to \\$1.76) on ~\\$10,531,496 volume. SafeTrade PEARL/USDT last ~\\$1.6824 / ~\\$1,148,489 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "PEARL/USDT"
    },
    {
     "project": "Gonka",
     "ticker": "GNK",
     "theme": "AI",
-    "price": 0.139903,
+    "price": 0.109936,
     "market_cap": 0,
-    "volume_24h": 9325.48,
+    "volume_24h": 8910.06,
     "score": 69,
     "tier": "WATCH",
     "dex": "WGNK Uniswap ETH",
-    "note": "DEX route: WGNK Uniswap ETH. +7.7% in 24h (range $0.119902 to $0.139907) on ~$9,325 volume. SafeTrade GNK/USDT last ~$0.14 / ~$9,326 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "DEX route: WGNK Uniswap ETH. -21.4% in 24h (range \\$0.109922 to \\$0.139918) on ~\\$8,910 volume (thin book, ignore the move). SafeTrade GNK/USDT last ~\\$0.11 / ~\\$8,910 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "GNK/USDT"
    },
    {
     "project": "Clore.ai",
     "ticker": "CLORE",
     "theme": "AI",
-    "price": 0.00123989,
-    "market_cap": 787834,
-    "volume_24h": 65815,
+    "price": 0.00127606,
+    "market_cap": 811214,
+    "volume_24h": 68789,
     "score": 52,
     "tier": "Spec",
     "dex": "Uniswap ETH thin",
-    "note": "DEX route: Uniswap ETH thin. -5.2% in 24h (range $0.00122748 to $0.00129274) on ~$65,815 volume. SafeTrade CLORE/USDT last ~$0.00137999 / ~$567 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "DEX route: Uniswap ETH thin. +3.0% in 24h (range \\$0.00122784 to \\$0.00136761) on ~\\$68,789 volume. SafeTrade CLORE/USDT last ~\\$0.00115112 / ~\\$126 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "CLORE/USDT"
    },
    {
     "project": "Neptune Cash",
     "ticker": "NPT",
     "theme": "Quantum",
-    "price": 0.12991,
-    "market_cap": 625877,
-    "volume_24h": 3117.71,
+    "price": 0.129924,
+    "market_cap": 627205,
+    "volume_24h": 812.31,
     "score": 52,
     "tier": "Spec",
     "dex": "",
-    "note": "No DEX route. ML-DSA implemented in TASM (official, Nov 16 dev update). +8.4% in 24h (range $0.119881 to $0.139903) on ~$3,118 volume (thin book, ignore the move). SafeTrade NPT/USDT last ~$0.13 / ~$3,118 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "No DEX route. ML-DSA implemented in TASM (official, Nov 16 dev update). +0.0% in 24h (range \\$0.109926 to \\$0.12993) on ~\\$812 volume (thin book, ignore the move). SafeTrade NPT/USDT last ~\\$0.13 / ~\\$812 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "NPT/USDT"
    },
    {
     "project": "Parano1d",
     "ticker": "NOID",
     "theme": "Quantum",
-    "price": 0.11502,
-    "market_cap": 1464662,
-    "volume_24h": 41026,
+    "price": 0.109936,
+    "market_cap": 1404790,
+    "volume_24h": 25658,
     "score": 35,
     "tier": "REJECT",
     "dex": "",
-    "note": "No DEX route. +15.1% in 24h (range $0.094912 to $0.168876) on ~$41,026 volume. SafeTrade NOID/USDT last ~$0.1151 / ~$41,027 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "No DEX route. -4.4% in 24h (range \\$0.108538 to \\$0.124733) on ~\\$25,658 volume. SafeTrade NOID/USDT last ~\\$0.11 / ~\\$25,658 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "NOID/USDT"
    },
    {
     "project": "TensorCash",
     "ticker": "TSC",
     "theme": "AI",
-    "price": 2.9,
-    "market_cap": 13504527,
-    "volume_24h": 49855,
+    "price": 2.97,
+    "market_cap": 13867037,
+    "volume_24h": 48613,
     "score": 47,
     "tier": "REJECT",
     "dex": "",
-    "note": "No DEX route. -9.1% in 24h (range $2.9 to $3.2) on ~$49,855 volume. SafeTrade TSC/USDT last ~$2.9 / ~$49,577 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "No DEX route. +1.8% in 24h (range \\$2.9 to \\$3.05) on ~\\$48,613 volume. SafeTrade TSC/USDT last ~\\$2.9724 / ~\\$48,345 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "TSC/USDT"
    },
    {
     "project": "Crynux",
     "ticker": "CNX",
     "theme": "AI",
-    "price": 0.00053752,
-    "market_cap": 933549,
-    "volume_24h": 214.55,
+    "price": 0.00055214,
+    "market_cap": 958923,
+    "volume_24h": 16.07,
     "score": 51,
     "tier": "WATCH",
     "dex": "Uniswap V4 Base thin",
-    "note": "DEX route: Uniswap V4 Base thin. -1.9% in 24h (range $0.00053749 to $0.00054959) on ~$215 volume (thin book, ignore the move). SafeTrade CNX/USDT last ~$0.0006 / ~$4 converted vol (snapshot Sat 11/28 ~8:05 AM CT).",
+    "note": "DEX route: Uniswap V4 Base thin. +2.7% in 24h (range \\$0.00053752 to \\$0.00059967) on ~\\$16 volume (thin book, ignore the move). SafeTrade CNX/USDT last ~\\$0.0006 / ~\\$4 converted vol (snapshot Sun 11/29 ~8:00 AM CT).",
     "pair": "CNX/USDT"
    }
   ],
@@ -2127,7 +2171,7 @@
    "x": "https://x.com/safetrade",
    "site": "https://safetrade.com",
    "announcements": "https://x.com/safetrade",
-   "listing_posts": "@safetrade: no posts overnight. CoinGecko shows 45 bases (off-niche rotation). No new AI or quantum listings.",
+   "listing_posts": "@safetrade: no posts overnight. CoinGecko shows 45 bases (rotation). No new AI or quantum listings.",
    "launchpad": "None",
    "trust_score": 2,
    "steps": [
@@ -2154,62 +2198,57 @@
    {
     "section": "prelaunch",
     "theme": "AI",
-    "text": "Flop (62): official airdrop rules are out and the agent gateway is live, but the site still says unscored and there is no audit. Stays WATCH; still missing a confirmed scoring start and an audit."
+    "text": "Flop (62): official airdrop rules out and new CLI/SDK releases shipped, but the site still says unscored and there is no audit. Stays WATCH; missing a confirmed scoring start and an audit."
    },
    {
     "section": "prelaunch",
     "theme": "Quantum",
-    "text": "Quip (65): needs an external audit and a dated TGE. DAC (48): still no official TGE post or token address; stays REJECT. Radar: QOMX \"mainnet live\" claims come only from reply-spam, not vetted."
+    "text": "Quip (65): needs an external audit and a dated TGE. DAC (48): still no official TGE post or token address; stays REJECT tier. QMS Network testnet recap posts are radar only (team-operated mining, unvetted)."
    },
    {
     "section": "tokens",
     "theme": "AI",
-    "text": "Ritual (76) -15.3% ($0.02275279, ~$1,814,900 vol), no news; still needs real DEX liquidity and an audit. Broad market soft (BTC -3.8%)."
+    "text": "Ritual (76) -3.6% (\\$0.02203797, ~\\$1,801,442 vol), no news; still needs real DEX liquidity and an audit. Gonka -21% on ~$9K volume is a thin book, ignored."
    },
    {
     "section": "tokens",
     "theme": "Quantum",
-    "text": "Quantus (81) -2.0% ($28.69, 24h $28.58 to $29.8, ~$376,320 vol). Testnet-miner claim closes Tue 12/1. Scores unchanged."
-   },
-   {
-    "section": "tokens",
-    "theme": "AI",
-    "text": "Parano1d +15.1% (24h $0.095 to $0.169, ~$41K vol), Neptune Cash +8.4% (~$3K vol) and Crynux (~$215 vol) are thin books; not used for scores."
+    "text": "Quantus (81) -6.0% (\\$26.95, 24h \\$26.77 to \\$28.8, ~\\$306,505 vol). Soqucoin -13.6% (~\\$143,743 vol), no news. Scores unchanged."
    },
    {
     "section": "safetrade",
     "theme": "Quantum",
-    "text": "SafeTrade 45 bases, no new niche listings. QUANTUS/USDT ~$28.338. Soqucoin XT.com listing still undated."
+    "text": "SafeTrade 45 bases, no new niche listings. QUANTUS/USDT ~\\$26.834. Soqucoin XT.com listing still undated."
    }
   ],
   "sources": [
-   {
-    "title": "Flop airdrop rules from Bangkok keynote (official)",
-    "url": "https://x.com/flop_labs/status/2126547742914740448"
-   },
-   {
-    "title": "Flop agent gateway live (official)",
-    "url": "https://x.com/flop_labs/status/2126565980063269222"
-   },
-   {
-    "title": "Flop testnet page",
-    "url": "https://flop.finance/testnet"
-   },
-   {
-    "title": "mldsa.fail ML-DSA-44 attack leaderboard (Quantus)",
-    "url": "https://mldsa.fail"
-   },
-   {
-    "title": "Quantus SLH-DSA crate (GitHub)",
-    "url": "https://github.com/Quantus-Network/qp-rusty-crystals"
-   },
    {
     "title": "Quantus testnet-miner claim deadline (official)",
     "url": "https://x.com/QuantusNetwork/status/2126290902322749588"
    },
    {
-    "title": "Axis CMO Base Build Show clip (official)",
-    "url": "https://x.com/axisrobotics/status/2126567533117579742"
+    "title": "Flop airdrop rules from Bangkok keynote (official)",
+    "url": "https://x.com/flop_labs/status/2126547742914740448"
+   },
+   {
+    "title": "Flop network releases (GitHub)",
+    "url": "https://github.com/flop-labs/network"
+   },
+   {
+    "title": "GenLayer weekend agent research experiment (official)",
+    "url": "https://x.com/GenLayer/status/2126708318882394533"
+   },
+   {
+    "title": "Verona closing night post (official)",
+    "url": "https://x.com/verona_dev/status/2127026796415652325"
+   },
+   {
+    "title": "Virtuals Weekly (official)",
+    "url": "https://x.com/virtuals_io/status/2127012833288507656"
+   },
+   {
+    "title": "Sui testnet ML-DSA-65 (third party)",
+    "url": "https://x.com/AsherLand/status/2127028685278437468"
    },
    {
     "title": "CoinGecko SafeTrade tickers",
