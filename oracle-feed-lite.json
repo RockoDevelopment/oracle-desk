@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-28T16:16:51-06:00",
+ "generated_at": "2026-11-28T20:24:46-06:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-11-28T16:16:51-06:00",
-  "next_scan": "2026-11-28T20:00:00-06:00",
+  "last_scan": "2026-11-28T20:24:46-06:00",
+  "next_scan": "2026-11-29T08:00:00-06:00",
   "activity": [
-   "4 PM scan: X watchlist accounts (quantum batch + AI batch), SafeTrade/launchpad accounts, quantum and AI keyword searches since 12:20 PM CT, SafeTrade tickers via CoinGecko",
-   "AI: no new official posts from GenLayer, Flop, TermiX, Axis, DATA, Dataline, Verona, Teneo, Ritual, Crynux, Fraction AI or Kite since noon. Community posts report settled inference on the Flop testnet (third party; official site still says unscored). Motes Genesis shills (repeat)",
-   "Quantum: Soqucoin ML-DSA-44 explainer (official, no news). Algorand 4M post-quantum transactions recap (third party). QOMX mainnet reply-spam and Asentum farm posts (repeats)",
-   "SafeTrade 43 bases via CoinGecko, unchanged since noon, no AI or quantum adds"
+   "8 PM scan: X watchlist accounts (quantum batch + AI batch), SafeTrade/launchpad accounts, quantum and AI keyword searches since 4:15 PM CT, SafeTrade tickers via CoinGecko",
+   "AI: Arthur Hayes pointed would-be FLOP miners to the testnet explorer model-usage page to pick hardware (founder; no new airdrop rules). No other official posts from GenLayer, TermiX, Axis, DATA, Dataline, Teneo, Ritual, Crynux, Fraction AI or Kite. Motes Genesis shills (repeat)",
+   "Quantum: Soqucoin mainnet passed block 67,000 and locked in its v2.6 security upgrade, with v2.7.0 and v2.8.0 next (official). Sui testnet ML-DSA-65 signatures and Cronos PQ validator keys (third party, established chains). Asentum farm and Americanfort quest posts (repeats)",
+   "SafeTrade 43 bases via CoinGecko, unchanged since 4 PM, no AI or quantum adds"
   ],
-  "x_reads_left_today": 971
+  "x_reads_left_today": 992
  },
  "watchlist": [
   {
@@ -829,7 +829,7 @@
    "market_cap": 960373,
    "volume_24h": 143553,
    "dex_route": "No official DEX route; CEX: SafeTrade (SOQ/USDT), NonKYC (SOQ/BTC+USDT), Biconomy (SOQ/USDT, indexed on CoinGecko Sun 11/8)",
-   "next_milestone": "First anniversary Thu 12/17 (official). XT.com listing of native SOQ (official Sat 11/21; trading-open date TBA, CEX only). 'Unleashed before 2027' teaser (official, no details). Still no official DEX route",
+   "next_milestone": "First anniversary Thu 12/17 (official). Mainnet passed block 67,000 and the v2.6 security upgrade is locked in; v2.7.0 and v2.8.0 next, undated (official Sat 11/28). XT.com listing of native SOQ (official Sat 11/21; trading-open date TBA, CEX only). Still no official DEX route",
    "milestone_date": "2026-12-17T00:00:00-06:00",
    "links": [
     {
@@ -1697,7 +1697,7 @@
    "at": "2026-11-28T08:09:12-06:00"
   }
  ],
- "snapshot_note": "4 PM scan Sat 11/28 ~4:15 PM CT. No priority (0/3). No new open campaigns or pre-launch updates since noon. X since 12:20 PM CT; SafeTrade tickers ~4:20 PM CT (43 bases, no niche adds). Not financial advice.",
+ "snapshot_note": "8 PM scan Sat 11/28 ~8:30 PM CT. No priority (0/3). No new open campaigns or pre-launch updates. X since 4:15 PM CT; SafeTrade tickers ~8:30 PM CT (43 bases, no niche adds). Not financial advice.",
  "deadlines": [
   {
    "project": "Quantus",
