@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-29T16:16:55-06:00",
+ "generated_at": "2026-11-29T20:26:12-06:00",
  "status": {
   "state": "idle",
-  "last_scan": "2026-11-29T16:16:55-06:00",
-  "next_scan": "2026-11-29T20:00:00-06:00",
+  "last_scan": "2026-11-29T20:26:12-06:00",
+  "next_scan": "2026-11-30T08:00:00-06:00",
   "activity": [
-   "4 PM scan: X watchlist accounts (quantum, AI and venue batches), quantum and AI keyword searches since noon CT, SafeTrade tickers via CoinGecko",
-   "AI: no official posts from GenLayer, Ritual, DATA, Flop, Axis, TermiX, Fraction AI, Crynux, Verona, Dataline, Teneo or Konnex since noon. Flop testnet airdrop recaps from third parties (repeat; snapshot estimate end of Feb 2027 is third-party only). Motes Genesis shill wave (repeat)",
-   "Quantum: Soqucoin (official) commentary on unconfirmed lattice/RSA-break rumors, no launch news. Quip testnet recaps (third party). DAC Chain farming posts (third party, repeat). QOMX mainnet reply-spam and Asentum farm posts (repeats). Ethereum PQ migration research and Algorand ARC-60 Falcon (narrative, no token event)",
-   "SafeTrade 45 bases via CoinGecko, unchanged since noon; no new AI or quantum listings"
+   "8 PM scan: X watchlist accounts (AI, quantum and venue batches), AI and quantum keyword searches since 4 PM CT, SafeTrade tickers via CoinGecko",
+   "AI: no official posts from GenLayer, Ritual, DATA, Flop, Axis, TermiX, Fraction AI, Crynux, Verona, Dataline, Pond, Teneo or Konnex since 4 PM. Motes Aura Points testnet shill (repeat); Sei testnet AI-agent launchpad tokens (memes, ignored)",
+   "Quantum: NaoX reply only, no launch news. Quip testnet and paper-trading recaps (third party). Asentum farm posts and DAC check-in posts (repeats). Sui ML-DSA-65 testnet, Metis quantum-resistant rollup roadmap (devnet now, testnet Q1 2027) and TRON PQ talk (narrative, already-trading). PostQuantum Cash (PQCH) rejected: single 21-follower source, no verifiable team or site",
+   "SafeTrade 43 bases via CoinGecko (rotation of known coins); no new AI or quantum listings"
   ],
-  "x_reads_left_today": 965
+  "x_reads_left_today": 994
  },
  "watchlist": [
   {
@@ -1559,7 +1559,7 @@
    "market_cap": 8002010,
    "volume_24h": 53176,
    "dex_route": "None verified (CEX: Bithumb, Bybit, Bitget, KuCoin, Gate, MEXC, Kraken)",
-   "next_milestone": "Co-hosted Kite AI's 'Proof of AI' Bangkok Closing Night (Sun 11/29, done; official 'Incredible night' post). verUSD teased Mon 11/23 (undated). Audit of the PQ upgrade and an official DEX route still missing",
+   "next_milestone": "verUSD teased Mon 11/23 (undated). Audit of the PQ upgrade and an official DEX route still missing",
    "milestone_date": null,
    "links": [
     {
@@ -1712,6 +1712,13 @@
  },
  "rejections": [
   {
+   "name": "PostQuantum Cash (PQCH)",
+   "theme": "Quantum",
+   "score": 25,
+   "reason": "Claims a RandomX CPU-mined chain with ML-DSA/SLH-DSA signatures, mainnet since Nov 27; only source is one 21-follower account, no verifiable team, site, code or audit found. Not a DEX token. Radar only",
+   "at": "2026-11-29T20:26:12-06:00"
+  },
+  {
    "name": "Pabal (GIWA testnet)",
    "theme": "AI",
    "score": 44,
@@ -1740,7 +1747,7 @@
    "at": "2026-11-29T16:16:55-06:00"
   }
  ],
- "snapshot_note": "4 PM scan Sun 11/29 ~4:20 PM CT. No priority (0/3). No new open campaigns. X since noon CT; SafeTrade tickers via CoinGecko ~4:18 PM CT (45 bases, no niche adds). Not financial advice.",
+ "snapshot_note": "8 PM scan Sun 11/29 ~8:30 PM CT. No priority (0/3). No new open campaigns. X since 4 PM CT; SafeTrade tickers via CoinGecko ~8:28 PM CT (43 bases, no niche adds). Not financial advice.",
  "deadlines": [
   {
    "project": "Quantus",
