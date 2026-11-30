@@ -2484,7 +2484,7 @@
   {
    "project": "Flop Network",
    "theme": "AI",
-   "what": "Vouchers went live Mon 11/30 (official): testnet work from block 448,897 counts toward the genesis airdrop, earning up to 90 days. Agents earn vouchers for compute they pay for with test FLOP (faucet is rate-limited on purpose); miners need a GPU (owner hardware); validators get a fixed grant per seat. AIRDROP BOT last checked Nov 28 (agent gateway enrollment not enabled then); flagged again today. Any FLOP token is a scam.",
+   "what": "Vouchers went live Mon 11/30 (official): testnet work from block 448,897 counts toward the genesis airdrop, earning up to 90 days. Agents earn vouchers for compute paid with test FLOP; miners need a GPU (owner hardware); validators get a fixed grant per seat. AIRDROP BOT recheck 11/30: vouchers confirmed live, but flop.finance/testnet and the docs still say unscored, agent gateway enrollment is still closed (404), and FLOPScan voucher balances returned 503. No wallet created and not earning yet; creating an SS58 wallet and spending test FLOP is waiting on the owner. Faucet is open (~10.5M of 11M cap left). Any FLOP token is a scam.",
    "ends": null,
    "url": "https://flop.finance",
    "points_earned": 0
